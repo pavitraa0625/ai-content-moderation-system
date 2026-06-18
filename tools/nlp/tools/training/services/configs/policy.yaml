@@ -1,0 +1,14 @@
+friend_filter_enabled: true
+friend_thresholds:
+  warn: 0.80
+  timeout: 0.90
+  ban: 0.97
+stranger_thresholds:
+  warn: 0.60
+  timeout: 0.80
+  ban: 0.93
+rulelist_override:
+  high_precision_match_action: "timeout"   # when direct swear match is found
+  ignore_if_friend: ["benign_swears"]     # classes/tags to ignore for friends
+timeout_seconds: 300
+idempotency_window_sec: 60
